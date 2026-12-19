@@ -1,0 +1,10 @@
+{
+  "resource_changes": [
+    {"address":"aws_ebs_volume.logs","type":"aws_ebs_volume",
+     "change":{"actions":["update"],"before":{"size":50},"after":{"size":250}}},
+    {"address":"aws_nat_gateway.egress","type":"aws_nat_gateway",
+     "change":{"actions":["create"]}},
+    {"address":"module.api.aws_instance.web","type":"aws_instance",
+     "change":{"actions":["create","delete"]}}
+  ]
+}
